@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 1</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: rgba(60, 60, 197, 0.833);
+      font-family: Arial, sans-serif;
+    }
+    button, a {
+      background-color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 10px;
+      color: darkblue;
+      margin: 10px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    img {
+      width: 150px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1 id="titulo">🌌Van gogh dice</h1>
+  <button onclick="cambiarTexto()">Cambiar texto</button>
+
+  <img src="https://i.pinimg.com/736x/d0/63/d7/d063d7b87d5d5b29c5c9728ebcc6a69a.jpg" alt="imagen decorativa">
+
+  <script>
+    function cambiarTexto() {
+      document.getElementById("titulo").innerText = "Más vale ser atrevido aunque se cometan muchos errores que ser estrecho de mente y demasiado prudente";
+    }
+  </script>
+
+  <a href="index.html">⬅ Volver al inicio</a>
+</body>
+</html>

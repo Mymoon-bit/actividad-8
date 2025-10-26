@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 2</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: rgb(1, 9, 94);
+      font-family: Arial, sans-serif;
+    }
+    button, a {
+      background-color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 10px;
+      color: darkgreen;
+      margin: 10px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    img {
+      width: 150px;
+      border-radius: 10px;
+    }
+    h2{
+      color: rgba(0, 0, 255, 0.432);
+    }
+  </style>
+</head>
+<body>
+  <h2>🐟frases del mar cambiales el color</h2>
+
+  <p class="nota">"El mar lo devuelve todo después de un tiempo, especialmente los recuerdos"</p>
+  <p class="nota">"El mar es como un tronco en llamas, siempre fascinante de mirar". </p>
+  <p class="nota">"La felicidad de estar en el mar es algo que no se explica, solo se vive"</p>
+
+  <button onclick="cambiarColor()">Cambiar color</button>
+  <img src="https://i.pinimg.com/736x/d8/2a/65/d82a65e9f84579e3143498f1a2fe3088.jpg" alt="imagen decorativa">
+
+  <script>
+    function cambiarColor() {
+      let notas = document.getElementsByClassName("nota");
+      for (let i = 0; i < notas.length; i++) {
+        notas[i].style.color = "blue";
+      }
+    }
+  </script>
+
+  <a href="index.html">⬅ Volver al inicio</a>
+</body>
+</html>

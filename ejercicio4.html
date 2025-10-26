@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 4</title>
+  <style>
+    body {
+      text-align: center;
+      background-color: rgb(234, 234, 140);
+      font-family: Arial, sans-serif;
+    }
+    section {
+      background-color: white;
+      margin: 10px;
+      padding: 10px;
+      border-radius: 10px;
+    }
+    button, a {
+      background-color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 10px;
+      color: rgb(255, 0, 208);
+      margin: 10px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    img {
+      width: 150px;
+      border-radius: 10px;
+    }
+    h2{
+      color: rgb(255, 255, 255);
+    }
+  </style>
+</head>
+<body>
+  <h2>Frases de videojuegos</h2>
+
+  <section>"Elige un trabajo que ames, y no tendrás que trabajar un solo día de tu vida." - Confucio.</section>
+  <section>"Nuestra mayor gloria no es no caer nunca, sino levantarnos cada vez que caemos." - Confucio.</section>
+  <section>"Si das pescado a un hombre hambriento lo nutrirás durante una jornada. Si le enseñas a pescar, le nutrirás toda su vida." - Lao-Tsé.</section>
+
+  <button onclick="cambiarFondo()">Cambiar fondo</button>
+  <img src="https://i.pinimg.com/1200x/8c/29/92/8c2992fcb0d93a60d7a9eaaacbf45186.jpg" alt="imagen decorativa">
+
+  <script>
+    function cambiarFondo() {
+      const secciones = document.querySelectorAll("section");
+      secciones.forEach(sec => {
+        sec.style.backgroundColor = "pink";
+      });
+    }
+  </script>
+
+  <a href="index.html">⬅ Volver al inicio</a>
+</body>
+</html>
